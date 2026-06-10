@@ -1,0 +1,1 @@
+fetch("https://publicreporting.cftc.gov/resource/gpe5-46if.json?cftc_contract_market_code=067411&`$order=report_date_as_yyyy_mm_dd DESC&`$limit=4").then(r=>r.json()).then(d=>console.log(d.length > 0 ? d[0] : "empty")).catch(e=>console.log(e))

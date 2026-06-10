@@ -1,0 +1,1 @@
+async function test() { const res = await fetch('https://query1.finance.yahoo.com/v7/finance/options/CL=F'); const data = await res.json(); console.log(data.optionChain.result[0].expirationDates); console.log(data.optionChain.result[0].options[0]); } test();

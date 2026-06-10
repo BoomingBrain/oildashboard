@@ -1,0 +1,1 @@
+async function test() { const res = await fetch('https://query1.finance.yahoo.com/v7/finance/quote?symbols=CL=F,CLc1,CLc2,CLc3,CLc4', {headers:{'User-Agent': 'Mozilla/5.0'}}); const data = await res.json(); console.log(data.quoteResponse.result.map(r => ({symbol: r.symbol, price: r.regularMarketPrice}))); } test();
